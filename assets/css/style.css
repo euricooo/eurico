@@ -4,11 +4,11 @@
   --panel2: #131d30;
   --text: #edf2fb;
   --muted: #94a2b8;
-  --line: rgba(164,184,218,.15);
+  --line: rgba(164, 184, 218, 0.15);
   --blue: #78a9ff;
   --cyan: #75e0e5;
-  --mono: 'DM Mono', monospace;
-  --sans: 'Manrope', sans-serif;
+  --mono: "DM Mono", monospace;
+  --sans: "Manrope", sans-serif;
 }
 
 * {
@@ -44,7 +44,7 @@ textarea {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  opacity: .035;
+  opacity: 0.035;
   z-index: 5;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
 }
@@ -60,14 +60,14 @@ textarea {
 
 .site-header {
   height: 78px;
-  padding: 0 max(32px, calc((100% - 1160px)/2));
+  padding: 0 max(32px, calc((100% - 1160px) / 2));
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
-  background: rgba(9,13,24,.88);
+  background: rgba(9, 13, 24, 0.88);
   backdrop-filter: blur(18px);
   z-index: 10;
 }
@@ -77,7 +77,7 @@ textarea {
   align-items: center;
   gap: 11px;
   font: 500 11px var(--mono);
-  letter-spacing: .12em;
+  letter-spacing: 0.12em;
 }
 
 .brand-mark {
@@ -131,7 +131,7 @@ textarea {
 .hero {
   min-height: 660px;
   display: grid;
-  grid-template-columns: 1.12fr .88fr;
+  grid-template-columns: 1.12fr 0.88fr;
   align-items: center;
   padding-block: 76px 82px;
   gap: 55px;
@@ -141,7 +141,7 @@ textarea {
 .section-index,
 .mini-label {
   font: 10px var(--mono);
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: #8495b0;
 }
 
@@ -174,7 +174,7 @@ textarea {
 
 .hero h1 {
   font-size: clamp(48px, 6.5vw, 83px);
-  letter-spacing: -.075em;
+  letter-spacing: -0.075em;
   line-height: 1.04;
   margin: 8px 0 17px;
   font-weight: 800;
@@ -221,7 +221,7 @@ textarea {
   font-size: 11px;
   font-weight: 800;
   cursor: pointer;
-  transition: .2s;
+  transition: 0.2s;
   border-radius: 3px;
 }
 
@@ -258,7 +258,7 @@ textarea {
   padding-top: 17px;
   margin-top: 52px;
   font: 9px var(--mono);
-  letter-spacing: .1em;
+  letter-spacing: 0.1em;
   color: #77869d;
 }
 
@@ -284,7 +284,7 @@ textarea {
   width: 290px;
   position: relative;
   z-index: 2;
-  background: linear-gradient(145deg,#17243a,#0d1423);
+  background: linear-gradient(145deg, #17243a, #0d1423);
   border: 1px solid #455c7d70;
   padding: 15px;
   box-shadow: 0 25px 90px #0008;
@@ -296,7 +296,7 @@ textarea {
   display: flex;
   justify-content: space-between;
   font: 9px var(--mono);
-  letter-spacing: .08em;
+  letter-spacing: 0.08em;
   color: #8395b1;
 }
 
@@ -307,7 +307,12 @@ textarea {
 .avatar-frame {
   height: 280px;
   margin: 14px 0;
-  background: radial-gradient(ellipse at 50% 35%,#365783,#17243b 52%,#101827);
+  background: radial-gradient(
+    ellipse at 50% 35%,
+    #365783,
+    #17243b 52%,
+    #101827
+  );
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -322,7 +327,7 @@ textarea {
 .avatar-placeholder {
   font-size: 100px;
   font-weight: 800;
-  letter-spacing: -.1em;
+  letter-spacing: -0.1em;
   color: #9abfff;
 }
 
@@ -359,7 +364,7 @@ textarea {
   width: 470px;
   height: 470px;
   border-style: dashed;
-  opacity: .55;
+  opacity: 0.55;
 }
 
 .float-tag {
@@ -370,7 +375,7 @@ textarea {
   border: 1px solid #526b8c80;
   color: #91a5c4;
   font: 9px var(--mono);
-  letter-spacing: .12em;
+  letter-spacing: 0.12em;
   line-height: 1.6;
   box-shadow: 0 10px 30px #0006;
 }
@@ -433,7 +438,7 @@ textarea {
   padding: 14px 40px 14px 0;
   white-space: nowrap;
   font: 10px var(--mono);
-  letter-spacing: .15em;
+  letter-spacing: 0.15em;
   color: #a4b5d0;
 }
 
@@ -479,8 +484,8 @@ textarea {
 }
 
 .section-heading h2 {
-  font-size: clamp(34px,4vw,49px);
-  letter-spacing: -.065em;
+  font-size: clamp(34px, 4vw, 49px);
+  letter-spacing: -0.065em;
   line-height: 1.12;
   margin: 12px 0 0;
 }
@@ -499,7 +504,7 @@ textarea {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1.1fr .9fr;
+  grid-template-columns: 1.1fr 0.9fr;
   gap: 100px;
 }
 
@@ -520,7 +525,7 @@ textarea {
 .about-lead p {
   font-size: 19px;
   line-height: 1.9;
-  letter-spacing: -.02em;
+  letter-spacing: -0.02em;
   color: #dce5f4;
   margin: 0;
 }
@@ -565,7 +570,7 @@ textarea {
 
 .subheading {
   font: 10px var(--mono);
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: var(--blue);
   padding-bottom: 17px;
   border-bottom: 1px solid var(--line);
@@ -611,14 +616,14 @@ textarea {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(4,1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 10px;
 }
 
 .skill-card {
   border: 1px solid var(--line);
   padding: 18px;
-  background: linear-gradient(135deg,#121c2d,#0d1421);
+  background: linear-gradient(135deg, #121c2d, #0d1421);
 }
 
 .skill-card span {
@@ -643,7 +648,7 @@ textarea {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
 
@@ -655,7 +660,7 @@ textarea {
 
 .project-image {
   height: 215px;
-  background: linear-gradient(135deg,#1c3456,#111b2c);
+  background: linear-gradient(135deg, #1c3456, #111b2c);
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -665,7 +670,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform .4s;
+  transition: transform 0.4s;
 }
 
 .project-card:hover .project-image img {
@@ -674,7 +679,7 @@ textarea {
 
 .project-placeholder {
   font: 11px var(--mono);
-  letter-spacing: .2em;
+  letter-spacing: 0.2em;
   color: #8da9d2;
 }
 
@@ -756,7 +761,7 @@ textarea {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
 
@@ -772,7 +777,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform .4s;
+  transition: transform 0.4s;
 }
 
 .gallery-card:hover img {
@@ -785,7 +790,7 @@ textarea {
   left: 0;
   right: 0;
   padding: 24px 13px 11px;
-  background: linear-gradient(transparent,#050a13d9);
+  background: linear-gradient(transparent, #050a13d9);
   font-size: 10px;
 }
 
@@ -826,16 +831,16 @@ textarea {
 
 .contact-panel {
   display: grid;
-  grid-template-columns: 1fr .8fr;
+  grid-template-columns: 1fr 0.8fr;
   gap: 80px;
-  background: linear-gradient(125deg,#131f33,#0e1625);
+  background: linear-gradient(125deg, #131f33, #0e1625);
   border: 1px solid #405a7d60;
   padding: 55px;
 }
 
 .contact-panel h2 {
-  font-size: clamp(36px,4.5vw,54px);
-  letter-spacing: -.065em;
+  font-size: clamp(36px, 4.5vw, 54px);
+  letter-spacing: -0.065em;
   line-height: 1.13;
   margin: 17px 0;
 }
@@ -868,7 +873,7 @@ textarea {
   display: grid;
   gap: 7px;
   font: 9px var(--mono);
-  letter-spacing: .12em;
+  letter-spacing: 0.12em;
   color: #9aabc4;
 }
 
@@ -918,7 +923,7 @@ textarea {
   justify-content: space-between;
   border-top: 1px solid var(--line);
   font: 9px var(--mono);
-  letter-spacing: .1em;
+  letter-spacing: 0.1em;
   color: #8391a7;
 }
 
@@ -938,9 +943,8 @@ textarea {
 ============================== */
 
 @media (max-width: 800px) {
-
   .section-wrap {
-    width: min(100% - 38px,600px);
+    width: min(100% - 38px, 600px);
   }
 
   .site-header {
@@ -977,7 +981,7 @@ textarea {
   }
 
   .hero h1 {
-    font-size: clamp(48px,13vw,72px);
+    font-size: clamp(48px, 13vw, 72px);
   }
 
   .hero-visual {
@@ -1050,7 +1054,7 @@ textarea {
   }
 
   .skills-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .project-grid {
@@ -1058,7 +1062,7 @@ textarea {
   }
 
   .gallery-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .gallery-card {
@@ -1090,9 +1094,8 @@ textarea {
 ============================== */
 
 @media (max-width: 420px) {
-
   .hero-visual {
-    transform: scale(.9);
+    transform: scale(0.9);
     margin: -15px 0;
   }
 
