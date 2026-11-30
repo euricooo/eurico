@@ -1,4 +1,3 @@
-
 import { supabase, isConfigured } from "./supabase.js";
 
 const $ = (s) => document.querySelector(s);
